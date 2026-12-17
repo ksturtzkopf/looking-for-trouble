@@ -1,0 +1,29 @@
+{
+  "protocol_key": "focused_3mode_60_v3",
+  "epoch": 1,
+  "seed": 20260719,
+  "settings": [1, 2],
+  "schedules_per_setting": 20,
+  "run_length": 60,
+  "presentation_counts": {
+    "unaided": 18,
+    "model_v2": 42
+  },
+  "per_condition_counts": {
+    "unaided": 6,
+    "model_v2": 14
+  },
+  "feedback": {
+    "trained_positions": [1, 9],
+    "untrained_positions": null,
+    "legacy_trained_positions_unchanged": [1, 12]
+  },
+  "human_reference_annotations": "excluded",
+  "schedule_bank_sha256": "1087c76bd1f1215a74c4ead209eae80a483206089e63dff6855256d2cdc59e05",
+  "source_manifests": {
+    "model_v2": {
+      "dataset_version": "model_v2-faster-rcnn-f1-fitted-v2-with-real-65d78ec34f0b",
+      "manifest_sha256": "390dff93841b017091ae52499459739eaa704f7d4d95bbc74f344943c1ad92c1"
+    }
+  }
+}

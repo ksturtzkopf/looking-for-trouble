@@ -1,0 +1,23 @@
+{
+  "protocol_version": "focused_3mode_60_v1",
+  "seed": 20260719,
+  "schedule_count_per_setting": 20,
+  "run_length": 60,
+  "feedback_count": 9,
+  "generator_configuration": {
+    "mode_counts_per_condition": {
+      "unaided": 6,
+      "annotations_v2": 7,
+      "model_v1": 7
+    },
+    "first_nine": "one condition-by-presentation-mode cell each",
+    "remainder": "single constrained shuffle; no condition or mode run over two",
+    "clip_rotation_across_schedules": "6/7/7",
+    "mean_serial_position_max_range": 2.5
+  },
+  "focused_setting_sha256": {
+    "1": "35bdb2fa7053e1c3e654fa5681162ff53208a5d02168dc023f7f6dc87bb6edc8",
+    "2": "60146ae17cf467ec970f0ab03344762e0c713ab104d1a8a53b2c9e6169a32a5b"
+  },
+  "schedule_bank_sha256": "d895ce5c8f41116d59d1057c376ae1d3bc8402eb4b8c508834fe70fd8302a7ff"
+}
